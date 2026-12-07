@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Optional local media tools
+/ffmpeg.exe
+/ffprobe.exe
+/TwitchDownloaderCLI/
+
+# Local OAuth credentials
+.env
+client.json
+token.json
+drive_token.json
+google_credentials.json
