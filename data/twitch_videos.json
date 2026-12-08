@@ -1538,5 +1538,46 @@
             }
         ],
         "chapters_complete": true
+    },
+    {
+        "id": "2952199257",
+        "title": "[698/730] 🔴 REACTS -> CLIPS -> FORTNITE -> R6 CHAMP PUSH 🔴",
+        "url": "https://www.twitch.tv/videos/2952199257",
+        "upload_date": "20261207",
+        "timestamp": 1796670615,
+        "duration": 22841,
+        "chapters": [
+            {
+                "start_time": 0,
+                "end_time": 6276,
+                "title": "Just Chatting"
+            },
+            {
+                "start_time": 6276,
+                "end_time": 7052,
+                "title": "Rainbow Six Siege"
+            },
+            {
+                "start_time": 7052,
+                "end_time": 8644,
+                "title": "Chess"
+            },
+            {
+                "start_time": 8644,
+                "end_time": 13265,
+                "title": "Rainbow Six Siege"
+            },
+            {
+                "start_time": 13265,
+                "end_time": 16312,
+                "title": "Fortnite"
+            },
+            {
+                "start_time": 16312,
+                "end_time": 22841,
+                "title": "Rainbow Six Siege"
+            }
+        ],
+        "chapters_complete": true
     }
 ]
