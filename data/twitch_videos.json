@@ -1579,5 +1579,36 @@
             }
         ],
         "chapters_complete": true
+    },
+    {
+        "id": "2953110888",
+        "title": "[699/730] 🔴 REACTS -> CHESS -> THE WHEEL OF SIEGE 🔴",
+        "url": "https://www.twitch.tv/videos/2953110888",
+        "upload_date": "20261208",
+        "timestamp": 1796757059,
+        "duration": 27659,
+        "chapters": [
+            {
+                "start_time": 0,
+                "end_time": 3474,
+                "title": "Rainbow Six Siege"
+            },
+            {
+                "start_time": 3474,
+                "end_time": 4161,
+                "title": "Just Chatting"
+            },
+            {
+                "start_time": 4161,
+                "end_time": 10346,
+                "title": "Chess"
+            },
+            {
+                "start_time": 10346,
+                "end_time": 27659,
+                "title": "Rainbow Six Siege"
+            }
+        ],
+        "chapters_complete": true
     }
 ]
