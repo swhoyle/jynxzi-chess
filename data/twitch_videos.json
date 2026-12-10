@@ -1610,5 +1610,36 @@
             }
         ],
         "chapters_complete": true
+    },
+    {
+        "id": "2954130203",
+        "title": "[700/730] 🟡 STREAM 700 IN A ROW 🟡 REACTS + CHESS + R6 DIAMOND PUSH 🟡",
+        "url": "https://www.twitch.tv/videos/2954130203",
+        "upload_date": "20261209",
+        "timestamp": 1796850924,
+        "duration": 20742,
+        "chapters": [
+            {
+                "start_time": 0,
+                "end_time": 1259,
+                "title": "Rainbow Six Siege"
+            },
+            {
+                "start_time": 1259,
+                "end_time": 5472,
+                "title": "Just Chatting"
+            },
+            {
+                "start_time": 5472,
+                "end_time": 7299,
+                "title": "Chess"
+            },
+            {
+                "start_time": 7299,
+                "end_time": 20742,
+                "title": "Rainbow Six Siege"
+            }
+        ],
+        "chapters_complete": true
     }
 ]
