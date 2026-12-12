@@ -1641,5 +1641,52 @@
             }
         ],
         "chapters_complete": true
+    },
+    {
+        "id": "2955962691",
+        "title": "[710/730] ♟️ CHESS w/ LEVY -> NEW FORTNITE SEASON #AD -> SOLO Q TO DIAMOND ♟️",
+        "url": "https://www.twitch.tv/videos/2955962691",
+        "upload_date": "20261211",
+        "timestamp": 1797023000,
+        "duration": 17497,
+        "chapters": [
+            {
+                "title": "Rainbow Six Siege",
+                "start_time": 0,
+                "end_time": 17497
+            }
+        ],
+        "chapters_complete": true
+    },
+    {
+        "id": "2954916091",
+        "title": "[709/730] ⚽️ FUTBOL -> KRILLION -> CHESS -> JYNXZI ESPORTS MATCH DAY @ 7:30 PM ET 🔴",
+        "url": "https://www.twitch.tv/videos/2954916091",
+        "upload_date": "20261210",
+        "timestamp": 1796928535,
+        "duration": 23502,
+        "chapters": [
+            {
+                "start_time": 0,
+                "end_time": 581,
+                "title": "Rainbow Six Siege"
+            },
+            {
+                "start_time": 581,
+                "end_time": 7232,
+                "title": "Just Chatting"
+            },
+            {
+                "start_time": 7232,
+                "end_time": 8591,
+                "title": "Chess"
+            },
+            {
+                "start_time": 8591,
+                "end_time": 23502,
+                "title": "Rainbow Six Siege"
+            }
+        ],
+        "chapters_complete": true
     }
 ]
