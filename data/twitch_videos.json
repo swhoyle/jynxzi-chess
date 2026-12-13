@@ -1688,5 +1688,46 @@
             }
         ],
         "chapters_complete": true
+    },
+    {
+        "id": "2956889035",
+        "title": "[711/730] 🔴 REACTS -> CHESS 700 ELO PUSH -> SOLO Q TO DIAMOND 🔴 LEVY vs WITTY ALIEN TOMORROW 3PM ET 🔴",
+        "url": "https://www.twitch.tv/videos/2956889035",
+        "upload_date": "20261212",
+        "timestamp": 1797103098,
+        "duration": 22592,
+        "chapters": [
+            {
+                "start_time": 0,
+                "end_time": 3966,
+                "title": "Rainbow Six Siege"
+            },
+            {
+                "start_time": 3966,
+                "end_time": 6085,
+                "title": "Rocket League"
+            },
+            {
+                "start_time": 6085,
+                "end_time": 7324,
+                "title": "Chess"
+            },
+            {
+                "start_time": 7324,
+                "end_time": 10413,
+                "title": "Just Chatting"
+            },
+            {
+                "start_time": 10413,
+                "end_time": 12445,
+                "title": "Chess"
+            },
+            {
+                "start_time": 12445,
+                "end_time": 22592,
+                "title": "Rainbow Six Siege"
+            }
+        ],
+        "chapters_complete": true
     }
 ]
