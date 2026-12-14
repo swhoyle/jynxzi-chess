@@ -26,7 +26,7 @@ SCOPES = [
 ]
 
 TOKEN_PATH = paths.PROJECT_ROOT / "token.json"
-PRIVACY = "public"
+PRIVACY = "private"
 
 
 def get_youtube_client():
