@@ -1,9 +1,6 @@
 name: Upload Twitch Chess to YouTube
 
 on:
-  schedule:
-    - cron: '17 6 * * *'
-      timezone: America/Los_Angeles
   workflow_dispatch:
 
 permissions:
@@ -15,7 +12,7 @@ concurrency:
 
 jobs:
   upload:
-    if: github.ref == 'refs/heads/main'
+    if: false # Paused due to copyright strikes; blocks scheduled and manual uploads
     runs-on: ubuntu-24.04
     defaults:
       run:
